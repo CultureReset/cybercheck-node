@@ -23,16 +23,19 @@ itself, and the desktop can be driven by voice or text from anywhere.
 <!-- branches:start -->
 ## Branches
 
-*Read from GitHub on 2026-09-29. 2 branches.*
+*Read from GitHub on 2026-11-28. 2 branches.*
 
-- **Default branch on GitHub:** `claude/review-codebase-zips-hck9hd`. It does **not** yet have this README or the audit fixes; those are on `claude/repo-code-analysis-y4n1k7`, which contains every commit of `claude/review-codebase-zips-hck9hd` and more, so it can be fast-forwarded without losing anything.
-- **`claude/repo-code-analysis-y4n1k7`** is where the README audit, the screenshots and the fixes were made.
-- Every other branch is already contained in `claude/repo-code-analysis-y4n1k7`; nothing is only on another branch.
+- **Default branch on GitHub:** `claude/review-codebase-zips-hck9hd`, which holds this README. Its latest commit is Sep 29, 2026, 4:28 PM CT.
+- The other branches hold older experiments and the Sept 29 README audit work. The earlier note that the default branch lacked this README is no longer true.
 
-| Branch | Last commit | Not in the work branch | Last commit message |
-| --- | --- | --- | --- |
-| `claude/repo-code-analysis-y4n1k7` (work branch) | 2026-09-29 | - | this README and the audit fixes |
-| `claude/review-codebase-zips-hck9hd` (default) | 2026-08-29 | 0 | Turn the box around: the desktop is driven, the phone is the way in |
+<details><summary>All 2 branches</summary>
+
+| Branch | Last commit | Last commit message |
+| --- | --- | --- |
+| `claude/repo-code-analysis-y4n1k7` | 2026-09-29 | README: default branch now carries the audited README and fixes |
+| `claude/review-codebase-zips-hck9hd` (default) | 2026-09-29 | README: branches, refreshed from GitHub |
+
+</details>
 
 <!-- branches:end -->
 
