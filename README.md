@@ -121,3 +121,9 @@ not installed, and says plainly which assertions the display could not verify.
     scripts/    first boot and health
     docs/       FLASH.md (buying, building, writing) and DESIGN.md (why)
     tests/      runnable without a Pi
+
+## Image and runtime boundaries
+
+The [image build](image/build.sh) assembles the staged system files. The image's first-boot and systemd files prepare the desktop session and launch the runtime. [runtime/docker-compose.yml](runtime/docker-compose.yml) describes the containers, while `runtime/agent/` implements the box configuration, device status, and desktop execution interfaces.
+
+[tests/agent.test.mjs](tests/agent.test.mjs) exercises configuration and status logic with fixtures. [tests/desktop.test.mjs](tests/desktop.test.mjs) starts an isolated X server to exercise desktop input and screenshots. Neither by itself proves the built image boots on the target hardware.
